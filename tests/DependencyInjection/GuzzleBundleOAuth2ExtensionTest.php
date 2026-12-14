@@ -3,7 +3,7 @@
 namespace Gregurco\Bundle\GuzzleBundleOAuth2Plugin\Test\DependencyInjection;
 
 use Gregurco\Bundle\GuzzleBundleOAuth2Plugin\DependencyInjection\GuzzleBundleOAuth2Extension;
-use Sainsburys\Guzzle\Oauth2\Middleware\OAuthMiddleware;
+use Gregurco\Bundle\GuzzleBundleOAuth2Plugin\Middleware\OAuthMiddleware;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 use PHPUnit\Framework\TestCase;
 

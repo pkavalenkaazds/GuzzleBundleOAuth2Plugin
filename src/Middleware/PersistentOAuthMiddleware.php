@@ -2,11 +2,10 @@
 
 namespace Gregurco\Bundle\GuzzleBundleOAuth2Plugin\Middleware;
 
-use Sainsburys\Guzzle\Oauth2\AccessToken;
-use Sainsburys\Guzzle\Oauth2\GrantType\GrantTypeInterface;
-use Sainsburys\Guzzle\Oauth2\GrantType\RefreshTokenGrantTypeInterface;
+use Gregurco\Bundle\GuzzleBundleOAuth2Plugin\AccessToken;
+use Gregurco\Bundle\GuzzleBundleOAuth2Plugin\GrantType\GrantTypeInterface;
+use Gregurco\Bundle\GuzzleBundleOAuth2Plugin\GrantType\RefreshTokenGrantTypeInterface;
 use GuzzleHttp\ClientInterface;
-use Sainsburys\Guzzle\Oauth2\Middleware\OAuthMiddleware;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Component\HttpFoundation\Session\SessionInterface;
 
