@@ -5,10 +5,9 @@ namespace Gregurco\Bundle\GuzzleBundleOAuth2Plugin\Middleware;
 use GuzzleHttp\ClientInterface;
 use Psr\Cache\CacheItemPoolInterface;
 use Psr\Cache\InvalidArgumentException;
-use Sainsburys\Guzzle\Oauth2\AccessToken;
-use Sainsburys\Guzzle\Oauth2\GrantType\GrantTypeInterface;
-use Sainsburys\Guzzle\Oauth2\GrantType\RefreshTokenGrantTypeInterface;
-use Sainsburys\Guzzle\Oauth2\Middleware\OAuthMiddleware;
+use Gregurco\Bundle\GuzzleBundleOAuth2Plugin\AccessToken;
+use Gregurco\Bundle\GuzzleBundleOAuth2Plugin\GrantType\GrantTypeInterface;
+use Gregurco\Bundle\GuzzleBundleOAuth2Plugin\GrantType\RefreshTokenGrantTypeInterface;
 
 class CachedOAuthMiddleware extends OAuthMiddleware
 {

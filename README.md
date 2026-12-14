@@ -11,7 +11,6 @@ This plugin integrates [OAuth2][1] functionality into [Guzzle Bundle][2], a bund
 ## Prerequisites
  - PHP 7.1 or above
  - [Guzzle Bundle][2]
- - [guzzle-oauth2-plugin][3]
 
 ## Installation
 
@@ -98,7 +97,7 @@ eight_points_guzzle:
                     username:       "johndoe"
                     password:       "A3ddj3w"
                     scope:          "administration"
-                    grant_type:     "Sainsburys\\Guzzle\\Oauth2\\GrantType\\PasswordCredentials"
+                    grant_type:     "Gregurco\\Bundle\\GuzzleBundleOAuth2Plugin\\GrantType\\PasswordCredentials"
 ```
 
 #### With client credentials in body
@@ -139,11 +138,9 @@ eight_points_guzzle:
 | private_key | Path to private key | for JwtBearer grant type | `"%kernel.root_dir%/path/to/private.key"` |
 | scope | One or more scope values indicating which parts of the user's account you wish to access | no | administration |
 | audience | | no | |
-| grant_type | Grant type class path. Class should implement GrantTypeInterface. <br/> Default: `Sainsburys\\Guzzle\\Oauth2\\GrantType\\ClientCredentials` | no | `Sainsburys\\Guzzle\\Oauth2\\GrantType\\PasswordCredentials`<br/>`Sainsburys\\Guzzle\\Oauth2\\GrantType\\AuthorizationCode`<br/>`Sainsburys\\Guzzle\\Oauth2\\GrantType\\JwtBearer` |
+| grant_type | Grant type class path. Class should implement GrantTypeInterface. <br/> Default: `Gregurco\\Bundle\\GuzzleBundleOAuth2Plugin\\GrantType\\ClientCredentials` | no | `Gregurco\\Bundle\\GuzzleBundleOAuth2Plugin\\GrantType\\PasswordCredentials`<br/>`Gregurco\\Bundle\\GuzzleBundleOAuth2Plugin\\GrantType\\JwtBearer` |
 | persistent | Token will be stored in session unless grant_type is client credentials; in which case it will be stored in the app cache. <br/> Default: false | no | |
 | retry_limit | How many times request will be repeated on failure. <br/> Default: 5 | no | |
-
-See more information about middleware [here][3].
 
 ## License
 
@@ -151,5 +148,4 @@ This middleware is licensed under the MIT License - see the LICENSE file for det
 
 [1]: http://www.xml.com/pub/a/2003/12/17/dive.html
 [2]: https://github.com/8p/EightPointsGuzzleBundle
-[3]: https://github.com/Sainsburys/guzzle-oauth2-plugin
 [4]: https://packagist.org/packages/gregurco/guzzle-bundle-oauth2-plugin
